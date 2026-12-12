@@ -1,0 +1,4 @@
+"CFBundleDisplayName" = "Ownworth";
+"NSFaceIDUsageDescription" = "Ownworth usa Face ID para mantener tu diario privado.";
+"NSHealthShareUsageDescription" = "Ownworth no lee tus datos de salud. Este permiso solo se usa para guardar tus registros y pausas en Apple Salud.";
+"NSHealthUpdateUsageDescription" = "Ownworth guarda tus registros como Estado de ánimo y tus pausas de autocompasión como Minutos de atención plena en Apple Salud.";
